@@ -1,0 +1,27 @@
+{
+  "name": "@goodsqc/china-shopping-link-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency URL parser and normalizer for Taobao, Tmall, Weidian, 1688, and cross-border shopping agent links.",
+  "type": "module",
+  "main": "parser.js",
+  "exports": {
+    ".": "./parser.js"
+  },
+  "keywords": [
+    "taobao",
+    "weidian",
+    "1688",
+    "qc-finder",
+    "shopping-agent",
+    "link-parser",
+    "goodsqc",
+    "cross-border-ecommerce"
+  ],
+  "homepage": "https://www.goodsqc.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/goodsqc/china-shopping-link-parser.git"
+  },
+  "author": "GoodsQC <info@goodsqc.com>",
+  "license": "MIT"
+}
